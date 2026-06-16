@@ -1,0 +1,9 @@
+{
+  "pred_41d": "github_protocol_v2/results/shimmer_seed42_final/results/41d_C1_to_C2_final_predictions.csv",
+  "feat_csv": "github_protocol_v2/outputs/shimmer/seed42/expert_pool/patient_summary/oracle_with_patient_summary.csv",
+  "out_dir": "github_protocol_v2/outputs/shimmer/seed42/strict_cv_b123",
+  "seed": 42,
+  "inner_splits": 3,
+  "min_threshold": 0.3,
+  "max_changed_rate": 0.2
+}
